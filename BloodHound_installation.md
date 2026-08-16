@@ -87,4 +87,7 @@ curl -L https://ghst.ly/getbhce | docker compose -f - up -d
 Watch the container logs (`docker compose logs -f`) during the first boot to retrieve your generated initial `admin` password.
 
 username : admin
-password: FSRKIXyspcXtW8O0mSj3SmywDS2i4ial
+password: 
+```
+FSRKIXyspcXtW8O0mSj3SmywDS2i4ial
+```
