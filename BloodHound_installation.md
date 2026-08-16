@@ -17,17 +17,23 @@ tar -xvzf bloodhound-cli-linux-amd64.tar.gz
 
 **macOS (ARM/Apple Silicon):**
 
-```bash
+bash
+```
 curl -L -o bloodhound-cli-darwin-arm64.tar.gz https://github.com/SpecterOps/bloodhound-cli/releases/latest/download/bloodhound-cli-darwin-arm64.tar.gz
+```
+```
 tar -xvzf bloodhound-cli-darwin-arm64.tar.gz
 
 ```
 
 **Windows (PowerShell):**
 
-```powershell
+powershell
+```
 curl.exe -L -o "$env:USERPROFILE\Downloads\bloodhound-cli-windows-amd64.zip" https://github.com/SpecterOps/bloodhound-cli/releases/latest/download/bloodhound-cli-windows-amd64.zip
 cd "$env:USERPROFILE\Downloads"
+```
+```
 tar -xf bloodhound-cli-windows-amd64.zip
 
 ```
@@ -36,11 +42,13 @@ tar -xf bloodhound-cli-windows-amd64.zip
 2. **Run the Install Command:** Allocates containers and initializes graph databases.
 Run the binary executable from your terminal:
 
-```bash
+bash
 # Linux / macOS
+```
 ./bloodhound-cli install
-
+```
 # Windows PowerShell
+```
 .\bloodhound-cli install
 
 ```
@@ -49,11 +57,11 @@ Run the binary executable from your terminal:
 3. **Capture the Initial Credentials:** Do not close the terminal immediately.
 Wait for the setup to finish. The terminal will print a **randomly generated admin password**:
 
-```text
+text
 [+] BloodHound is ready to go!
 [+] You can log in as `admin` with this password: <GENERATED_PASSWORD>
 
-```
+
 
 
 4. **Access the Web Interface:**
